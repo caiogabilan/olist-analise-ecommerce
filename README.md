@@ -1,1 +1,84 @@
-# olist-analise-ecommerce
+# Análise de E-commerce Olist
+
+Análise exploratória do e-commerce brasileiro Olist com **SQL (DuckDB)** e **Python (pandas, matplotlib)**, com foco em desempenho de vendas e satisfação dos clientes.
+
+**Pergunta-guia:** como está o desempenho do e-commerce e o que afeta a satisfação dos clientes?
+
+## Dados
+
+- Fonte: [Brazilian E-Commerce Public Dataset by Olist (Kaggle)](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
+- 9 tabelas, cerca de 99 mil pedidos entre set/2016 e out/2018
+- Os dados não estão neste repositório. Para reproduzir, baixe-os no Kaggle e coloque os CSVs na pasta `data/`.
+
+## Stack
+
+- Python 3.12
+- DuckDB (SQL sobre os CSVs)
+- pandas e matplotlib
+- Jupyter Notebook (VS Code)
+
+## Estrutura do projeto
+
+```
+olist-analise-ecommerce/
+├── data/                  # CSVs do Kaggle (não versionados)
+├── notebooks/
+│   └── 01_exploracao.ipynb
+├── carregar_dados.py      # carrega os CSVs no DuckDB
+├── faturamento_mensal.png
+└── requirements.txt
+```
+
+## Como reproduzir
+
+```bash
+git clone https://github.com/caiogabilan/olist-analise-ecommerce.git
+cd olist-analise-ecommerce
+python -m venv .venv
+.venv\Scripts\activate        # Windows (Mac/Linux: source .venv/bin/activate)
+pip install -r requirements.txt
+# coloque os CSVs do Kaggle em data/
+python carregar_dados.py
+```
+
+Depois, abra `notebooks/01_exploracao.ipynb`.
+
+## Visão geral do dataset
+
+- 99.441 pedidos, 96.096 clientes únicos e 3.095 vendedores
+- Período: 04/09/2016 a 17/10/2018
+- Cerca de 97% dos pedidos foram entregues; cancelados e indisponíveis somam aproximadamente 1,2%
+- A recompra é baixa: há só ~3% mais pedidos do que clientes únicos
+
+## Análises e resultados
+
+### 1. Como evoluíram pedidos e faturamento por mês?
+
+![Faturamento mensal](faturamento_mensal.png)
+
+- Os pedidos entregues cresceram de forma consistente em 2017, de 750 em jan/2017 para 4.478 em out/2017.
+- O pico foi em nov/2017: 7.289 pedidos e R$ 987 mil, possivelmente por efeito da Black Friday.
+- Em 2018 o volume se estabiliza entre 6 mil e 7 mil pedidos por mês, com faturamento entre R$ 826 mil e R$ 977 mil.
+- _Metodologia:_ considera apenas pedidos entregues e o preço dos itens, sem frete. Os meses de 2016 têm volume muito baixo e ficaram fora da análise de tendência.
+
+### 2. Quais categorias de produto mais vendem?
+
+_Em andamento._
+
+### 3. O atraso na entrega afeta a nota de avaliação?
+
+_Em andamento._
+
+### 4. Quais são os melhores vendedores por estado?
+
+_Em andamento._
+
+## Próximos passos
+
+- [ ] Concluir as perguntas 2 a 4
+- [ ] Publicar dashboard (link aqui)
+- [ ] Adicionar diagrama de relacionamento das tabelas
+
+## Autor
+
+**Caio Gabilan**: [LinkedIn](https://www.linkedin.com/in/caiogabilan/) | [GitHub](https://github.com/caiogabilan)
