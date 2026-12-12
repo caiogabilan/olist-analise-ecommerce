@@ -92,8 +92,6 @@ Depois, abra `notebooks/01_exploracao.ipynb`.
 
 **[Ver dashboard interativo](https://datastudio.google.com/s/jniqMr7qpfU)**
 
-- [ ] Adicionar diagrama de relacionamento das tabelas
-
 ## Autor
 
 **Caio Gabilan**: [LinkedIn](https://www.linkedin.com/in/caiogabilan/) | [GitHub](https://github.com/caiogabilan)
