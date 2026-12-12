@@ -73,10 +73,12 @@ Depois, abra `notebooks/01_exploracao.ipynb`.
 
 ## Pergunta 3: o atraso na entrega afeta a nota de avaliação?
 
-- Pedidos entregues no prazo têm nota média de 4,29, contra 2,27 dos atrasados. A nota cai conforme o atraso cresce: 3,29 (1 a 3 dias), 2,11 (4 a 7 dias) e 1,70 (mais de 7 dias).
-  A queda aumenta com o tamanho do atraso: 3,29 (1 a 3 dias), 2,11 (4 a 7 dias) e 1,70 (mais de 7 dias).
-  Cerca de 6,7% dos pedidos entregues chegaram atrasados. Mesmo sendo minoria, um atraso de apenas 1 a 3 dias já reduz a nota em cerca de 1 ponto.
-  Observação: os dados mostram associação, não causalidade. Pedidos atrasados podem ter outros problemas além do prazo. Entregas no próprio dia estimado foram consideradas no prazo.
+Pedidos entregues no prazo têm nota média de 4,29, contra 2,27 dos atrasados. A nota cai conforme o atraso cresce: 3,29 (1 a 3 dias), 2,11 (4 a 7 dias) e 1,70 (mais de 7 dias).
+
+A queda aumenta com o tamanho do atraso: 3,29 (1 a 3 dias), 2,11 (4 a 7 dias) e 1,70 (mais de 7 dias).
+Cerca de 6,7% dos pedidos entregues chegaram atrasados. Mesmo sendo minoria, um atraso de apenas 1 a 3 dias já reduz a nota em cerca de 1 ponto.
+
+Observação: os dados mostram associação, não causalidade. Pedidos atrasados podem ter outros problemas além do prazo. Entregas no próprio dia estimado foram consideradas no prazo.
 
 ### 4. Quais são os melhores vendedores por estado?
 
