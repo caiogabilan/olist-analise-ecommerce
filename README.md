@@ -90,9 +90,8 @@ Depois, abra `notebooks/01_exploracao.ipynb`.
 - Implicação de negócio: expandir a base de vendedores fora do Sul/Sudeste reduziria a dependência de poucos nomes.
 - _Metodologia:_ apenas pedidos entregues, preço dos itens sem frete, ranking com `ROW_NUMBER() OVER (PARTITION BY estado ...)`.
 
-## Próximos passos
+**[Ver dashboard interativo](https://datastudio.google.com/s/jniqMr7qpfU)**
 
-- [ ] Publicar dashboard (link aqui)
 - [ ] Adicionar diagrama de relacionamento das tabelas
 
 ## Autor
