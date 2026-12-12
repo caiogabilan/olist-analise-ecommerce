@@ -63,7 +63,13 @@ Depois, abra `notebooks/01_exploracao.ipynb`.
 
 ### 2. Quais categorias de produto mais vendem?
 
-_Em andamento._
+![Top 10 categorias](top_categorias.png)
+
+- As líderes em faturamento são health_beauty (R$ 1,23 mi), watches_gifts (R$ 1,17 mi) e bed_bath_table (R$ 1,02 mi).
+- As 10 maiores categorias concentram 62,4% do faturamento, e nenhuma passa de 9,3%: o negócio é diversificado.
+- Volume e faturamento divergem: bed_bath_table lidera em pedidos, mas watches_gifts fatura mais com menos pedidos, por causa do ticket médio mais alto (~R$ 199 por item, contra ~R$ 93).
+- _Metodologia:_ apenas pedidos entregues, preço dos itens sem frete.
+- Volume e faturamento divergem: bed_bath_table lidera em pedidos, mas watches_gifts fatura mais com menos pedidos, porque combina ticket alto (R$ 199 por item) com volume grande. Categorias como musical_instruments (R$ 283) e small_appliances (R$ 278) têm itens ainda mais caros, mas vendem pouco.
 
 ### 3. O atraso na entrega afeta a nota de avaliação?
 
