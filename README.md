@@ -71,14 +71,14 @@ Depois, abra `notebooks/01_exploracao.ipynb`.
 - _Metodologia:_ apenas pedidos entregues, preço dos itens sem frete.
 - Volume e faturamento divergem: bed_bath_table lidera em pedidos, mas watches_gifts fatura mais com menos pedidos, porque combina ticket alto (R$ 199 por item) com volume grande. Categorias como musical_instruments (R$ 283) e small_appliances (R$ 278) têm itens ainda mais caros, mas vendem pouco.
 
-## Pergunta 3: o atraso na entrega afeta a nota de avaliação?
+### 3. O atraso na entrega afeta a nota de avaliação?
 
-Pedidos entregues no prazo têm nota média de 4,29, contra 2,27 dos atrasados. A nota cai conforme o atraso cresce: 3,29 (1 a 3 dias), 2,11 (4 a 7 dias) e 1,70 (mais de 7 dias).
+![Nota por faixa de atraso](atraso_nota.png)
 
-A queda aumenta com o tamanho do atraso: 3,29 (1 a 3 dias), 2,11 (4 a 7 dias) e 1,70 (mais de 7 dias).
-Cerca de 6,7% dos pedidos entregues chegaram atrasados. Mesmo sendo minoria, um atraso de apenas 1 a 3 dias já reduz a nota em cerca de 1 ponto.
-
-Observação: os dados mostram associação, não causalidade. Pedidos atrasados podem ter outros problemas além do prazo. Entregas no próprio dia estimado foram consideradas no prazo.
+- Pedidos entregues no prazo têm nota média de 4,29, contra 2,27 dos atrasados.
+- A nota cai conforme o atraso cresce: 3,29 (1 a 3 dias), 2,11 (4 a 7 dias) e 1,70 (mais de 7 dias).
+- Cerca de 6,7% dos pedidos entregues chegaram atrasados. Mesmo sendo minoria, um atraso de apenas 1 a 3 dias já reduz a nota em cerca de 1 ponto.
+- _Metodologia:_ pedidos entregues com avaliação; nota média por pedido para evitar duplicidade; entrega no dia estimado considerada no prazo. Os dados mostram associação, não causalidade.
 
 ### 4. Quais são os maiores vendedores por estado?
 
