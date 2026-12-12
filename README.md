@@ -80,13 +80,18 @@ Cerca de 6,7% dos pedidos entregues chegaram atrasados. Mesmo sendo minoria, um 
 
 Observação: os dados mostram associação, não causalidade. Pedidos atrasados podem ter outros problemas além do prazo. Entregas no próprio dia estimado foram consideradas no prazo.
 
-### 4. Quais são os melhores vendedores por estado?
+### 4. Quais são os maiores vendedores por estado?
 
-_Em andamento._
+![Faturamento por estado do vendedor](vendedores_estado.png)
+
+- SP concentra 64,4% do faturamento (R$ 8,51 mi), mais de 6 vezes o segundo colocado (PR, 9,3%, R$ 1,23 mi). Os 5 maiores estados somam 91,9%.
+- Nos grandes estados a venda é pulverizada: os 3 maiores vendedores de SP representam só 7,2% do estado.
+- Em estados com poucos vendedores ativos, como BA e PE, os 3 maiores concentram cerca de 90% do faturamento.
+- Implicação de negócio: expandir a base de vendedores fora do Sul/Sudeste reduziria a dependência de poucos nomes.
+- _Metodologia:_ apenas pedidos entregues, preço dos itens sem frete, ranking com `ROW_NUMBER() OVER (PARTITION BY estado ...)`.
 
 ## Próximos passos
 
-- [ ] Concluir as perguntas 3 a 4
 - [ ] Publicar dashboard (link aqui)
 - [ ] Adicionar diagrama de relacionamento das tabelas
 
