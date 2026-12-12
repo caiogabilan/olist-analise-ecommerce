@@ -81,7 +81,7 @@ _Em andamento._
 
 ## Próximos passos
 
-- [ ] Concluir as perguntas 2 a 4
+- [ ] Concluir as perguntas 3 a 4
 - [ ] Publicar dashboard (link aqui)
 - [ ] Adicionar diagrama de relacionamento das tabelas
 
