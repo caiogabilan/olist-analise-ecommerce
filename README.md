@@ -31,8 +31,6 @@ Análise exploratória do e-commerce brasileiro Olist com **SQL (DuckDB)**, **Py
 
 ## Estrutura do projeto
 
-## Estrutura do projeto
-
 ```
 olist-analise-ecommerce/
 ├── data/                    # CSVs do Kaggle (não versionados)
