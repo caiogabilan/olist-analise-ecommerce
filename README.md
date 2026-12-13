@@ -6,7 +6,7 @@ Análise exploratória do e-commerce brasileiro Olist com **SQL (DuckDB)**, **Py
 
 **[Ver dashboard interativo](https://datastudio.google.com/s/kVwNhEZk1Eg)**
 
-![Dashboard](dashboard.png)
+![Dashboard](dashboard_.png)
 
 ## Principais resultados
 
