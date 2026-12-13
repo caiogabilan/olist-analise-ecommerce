@@ -31,12 +31,15 @@ Análise exploratória do e-commerce brasileiro Olist com **SQL (DuckDB)**, **Py
 
 ## Estrutura do projeto
 
+## Estrutura do projeto
+
+```
 olist-analise-ecommerce/
-├── data/ # CSVs do Kaggle (não versionados)
-├── dashboard_data/ # tabelas agregadas usadas no dashboard
+├── data/                    # CSVs do Kaggle (não versionados)
+├── dashboard_data/          # tabelas agregadas usadas no dashboard
 ├── notebooks/
-│ └── 01_exploracao.ipynb
-├── carregar_dados.py # carrega os CSVs no DuckDB
+│   └── 01_exploracao.ipynb
+├── carregar_dados.py        # carrega os CSVs no DuckDB
 ├── diagrama_tabelas.png
 ├── faturamento_mensal.png
 ├── top_categorias.png
@@ -44,6 +47,7 @@ olist-analise-ecommerce/
 ├── vendedores_estado.png
 ├── dashboard.png
 └── requirements.txt
+```
 
 ## Como reproduzir
 
