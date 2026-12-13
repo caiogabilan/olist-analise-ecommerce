@@ -1,8 +1,19 @@
 # Análise de E-commerce Olist
 
-Análise exploratória do e-commerce brasileiro Olist com **SQL (DuckDB)** e **Python (pandas, matplotlib)**, com foco em desempenho de vendas e satisfação dos clientes.
+Análise exploratória do e-commerce brasileiro Olist com **SQL (DuckDB)**, **Python (pandas, matplotlib)** e **Data Studio**, com foco em desempenho de vendas e satisfação dos clientes.
 
 **Pergunta-guia:** como está o desempenho do e-commerce e o que afeta a satisfação dos clientes?
+
+**[Ver dashboard interativo](https://datastudio.google.com/s/kVwNhEZk1Eg)**
+
+![Dashboard](dashboard.png)
+
+## Principais resultados
+
+- **Pedidos atrasados têm nota 2,27, contra 4,29 no prazo.** Cerca de 6,7% dos pedidos atrasam, e a nota cai conforme o atraso cresce.
+- **SP concentra 64,4% do faturamento**, e os 5 maiores estados somam 91,9%.
+- **Nenhuma categoria passa de 9,3% do faturamento**; as 10 maiores somam 62,4%.
+- **O pico de vendas foi em nov/2017** (R$ 987 mil), possivelmente por efeito da Black Friday.
 
 ## Dados
 
@@ -16,18 +27,23 @@ Análise exploratória do e-commerce brasileiro Olist com **SQL (DuckDB)** e **P
 - DuckDB (SQL sobre os CSVs)
 - pandas e matplotlib
 - Jupyter Notebook (VS Code)
+- Looker Studio / Data Studio (dashboard)
 
 ## Estrutura do projeto
 
-```
 olist-analise-ecommerce/
-├── data/                  # CSVs do Kaggle (não versionados)
+├── data/ # CSVs do Kaggle (não versionados)
+├── dashboard_data/ # tabelas agregadas usadas no dashboard
 ├── notebooks/
-│   └── 01_exploracao.ipynb
-├── carregar_dados.py      # carrega os CSVs no DuckDB
+│ └── 01_exploracao.ipynb
+├── carregar_dados.py # carrega os CSVs no DuckDB
+├── diagrama_tabelas.png
 ├── faturamento_mensal.png
+├── top_categorias.png
+├── atraso_nota.png
+├── vendedores_estado.png
+├── dashboard.png
 └── requirements.txt
-```
 
 ## Como reproduzir
 
@@ -73,9 +89,8 @@ Depois, abra `notebooks/01_exploracao.ipynb`.
 
 - As líderes em faturamento são health_beauty (R$ 1,23 mi), watches_gifts (R$ 1,17 mi) e bed_bath_table (R$ 1,02 mi).
 - As 10 maiores categorias concentram 62,4% do faturamento, e nenhuma passa de 9,3%: o negócio é diversificado.
-- Volume e faturamento divergem: bed_bath_table lidera em pedidos, mas watches_gifts fatura mais com menos pedidos, por causa do ticket médio mais alto (~R$ 199 por item, contra ~R$ 93).
-- _Metodologia:_ apenas pedidos entregues, preço dos itens sem frete.
 - Volume e faturamento divergem: bed_bath_table lidera em pedidos, mas watches_gifts fatura mais com menos pedidos, porque combina ticket alto (R$ 199 por item) com volume grande. Categorias como musical_instruments (R$ 283) e small_appliances (R$ 278) têm itens ainda mais caros, mas vendem pouco.
+- _Metodologia:_ apenas pedidos entregues, preço dos itens sem frete.
 
 ### 3. O atraso na entrega afeta a nota de avaliação?
 
@@ -95,8 +110,6 @@ Depois, abra `notebooks/01_exploracao.ipynb`.
 - Em estados com poucos vendedores ativos, como BA e PE, os 3 maiores concentram cerca de 90% do faturamento.
 - Implicação de negócio: expandir a base de vendedores fora do Sul/Sudeste reduziria a dependência de poucos nomes.
 - _Metodologia:_ apenas pedidos entregues, preço dos itens sem frete, ranking com `ROW_NUMBER() OVER (PARTITION BY estado ...)`.
-
-**[Ver dashboard interativo](https://datastudio.google.com/s/jniqMr7qpfU)**
 
 ## Autor
 
