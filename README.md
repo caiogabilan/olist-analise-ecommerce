@@ -50,6 +50,12 @@ Depois, abra `notebooks/01_exploracao.ipynb`.
 - Cerca de 97% dos pedidos foram entregues; cancelados e indisponíveis somam aproximadamente 1,2%
 - A recompra é baixa: há só ~3% mais pedidos do que clientes únicos
 
+## Modelo de dados
+
+![Diagrama das tabelas](diagrama_tabelas.png)
+
+`orders` é a tabela central: liga com `customers`, `order_items`, `order_payments` e `order_reviews`. Os itens do pedido (`order_items`) ligam com `products` e `sellers`, e os nomes de categoria são traduzidos pela tabela `product_category_name_translation`. A tabela `geolocation` não foi usada nas análises.
+
 ## Análises e resultados
 
 ### 1. Como evoluíram pedidos e faturamento por mês?
